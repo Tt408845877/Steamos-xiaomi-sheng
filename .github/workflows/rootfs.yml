@@ -1,3 +1,4 @@
+# trigger: reindex 2026-12-23
 name: Build SteamOS for sheng (Steam Frame base)
 
 # 用 Steam Frame 官方镜像（Holo Core / SteamOS aarch64）作底包，注入 sheng 的内核/固件/设备包，
